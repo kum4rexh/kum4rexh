@@ -12,7 +12,7 @@
 
 ### About
 
-First-year Computer Science & Engineering student focused on building **clean web applications**, **CLI & document automation**, and **developer-facing templates**. I care about turning repetitive workflows into fast, reliable, well-tested software.
+First-year Computer Science & Engineering student focused on building **clean web applications**, **CLI & document automation**, and **practical developer tools**. I care about turning repetitive workflows into fast, reliable, well-tested software.
 
 ---
 
@@ -28,19 +28,11 @@ First-year Computer Science & Engineering student focused on building **clean we
       <sub>Automated certificate generator with CSV email deduplication, dynamic long-name centering, high-DPI PNG output, and combined multi-page PDF export.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/kum4rexh/readme-templates">readme-templates</a></strong>
-      <br />
-      <code>Markdown</code> · <code>SVG</code> · <code>GitHub UI</code>
-      <br /><br />
-      <sub>Curated library of copy-paste-ready GitHub Profile &amp; Project README blueprints powered by reliable self-hosted SVG headers.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
       <strong><a href="https://github.com/kum4rexh/readme-banner-cli">readme-banner-cli</a></strong>
-      &nbsp;·&nbsp; <code>Python CLI</code> · <code>SVG</code> · <code>Zero Dependencies</code>
       <br />
-      <sub>Pure-stdlib Python CLI that generates XML-safe, theme-preset SVG hero banners (<code>obsidian</code>, <code>midnight</code>, <code>emerald</code>, <code>slate-light</code>) for developer repositories.</sub>
+      <code>Python CLI</code> · <code>SVG</code> · <code>Zero Dependencies</code>
+      <br /><br />
+      <sub>Pure-stdlib Python CLI that generates XML-safe, theme-preset SVG hero banners (<code>obsidian</code>, <code>midnight</code>, <code>emerald</code>, <code>slate-light</code>) for GitHub READMEs.</sub>
     </td>
   </tr>
 </table>
