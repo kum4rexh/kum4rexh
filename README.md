@@ -15,7 +15,7 @@ First-year Computer Science & Engineering student focused on building **clean we
 <table>
   <tr>
     <td width="100%">
-      <strong><a href="https://github.com/kumareshofficial01-lgtm/tes-certificate-generator">tes-certificate-generator</a></strong>
+      <strong><a href="https://github.com/kum4rexh/tes-certificate-generator">tes-certificate-generator</a></strong>
       &nbsp;·&nbsp; <code>Python</code> · <code>Pillow</code> · <code>ReportLab</code>
       <br />
       <sub>
