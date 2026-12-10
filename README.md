@@ -28,10 +28,18 @@ First-year Computer Science & Engineering student focused on building **clean we
       <sub>Automated certificate generator with CSV email deduplication, dynamic long-name centering, high-DPI PNG output, and combined multi-page PDF export.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/kum4rexh/readme-banner-cli">readme-banner-cli</a></strong>
+      <strong><a href="https://github.com/kum4rexh/tes-qr-entry-passes">tes-qr-entry-passes</a></strong>
       <br />
-      <code>Python CLI</code> · <code>SVG</code> · <code>Zero Dependencies</code>
+      <code>Python</code> · <code>QR Code</code> · <code>HTML/JS</code>
       <br /><br />
+      <sub>Deterministic SHA-256 QR entry pass generator with CSV deduplication, dark-mode pass cards, and both CLI &amp; browser ticket ID validators.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong><a href="https://github.com/kum4rexh/readme-banner-cli">readme-banner-cli</a></strong>
+      &nbsp;·&nbsp; <code>Python CLI</code> · <code>SVG</code> · <code>Zero Dependencies</code>
+      <br />
       <sub>Pure-stdlib Python CLI that generates XML-safe, theme-preset SVG hero banners (<code>obsidian</code>, <code>midnight</code>, <code>emerald</code>, <code>slate-light</code>) for GitHub READMEs.</sub>
     </td>
   </tr>
