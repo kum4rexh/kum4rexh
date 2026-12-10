@@ -1,0 +1,38 @@
+<svg width="1200" height="148" viewBox="0 0 1200 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1424" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Focus -->
+  <g transform="translate(0, 0)">
+    <rect width="384" height="148" rx="14" fill="url(#cardGrad)" />
+    <rect x="0.75" y="0.75" width="382.5" height="146.5" rx="13.25" stroke="#1E293B" stroke-width="1.5" />
+    <circle cx="32" cy="36" r="5" fill="#38BDF8" />
+    <text x="48" y="40.5" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">PRIMARY FOCUS</text>
+    <text x="28" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Automation &amp; Web</text>
+    <text x="28" y="114" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">CLI tools, PDF/image pipelines, UI</text>
+  </g>
+
+  <!-- Card 2: Stack -->
+  <g transform="translate(408, 0)">
+    <rect width="384" height="148" rx="14" fill="url(#cardGrad)" />
+    <rect x="0.75" y="0.75" width="382.5" height="146.5" rx="13.25" stroke="#1E293B" stroke-width="1.5" />
+    <circle cx="32" cy="36" r="5" fill="#818CF8" />
+    <text x="48" y="40.5" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">CORE LANGUAGES</text>
+    <text x="28" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Python · TypeScript</text>
+    <text x="28" y="114" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Plus JavaScript, HTML5, CSS3 &amp; SVG</text>
+  </g>
+
+  <!-- Card 3: Open Source -->
+  <g transform="translate(816, 0)">
+    <rect width="384" height="148" rx="14" fill="url(#cardGrad)" />
+    <rect x="0.75" y="0.75" width="382.5" height="146.5" rx="13.25" stroke="#1E293B" stroke-width="1.5" />
+    <circle cx="32" cy="36" r="5" fill="#34D399" />
+    <text x="48" y="40.5" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">PUBLIC REPOSITORIES</text>
+    <text x="28" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Tooling &amp; Templates</text>
+    <text x="28" y="114" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Zero-fluff, reproducible builds</text>
+  </g>
+</svg>
